@@ -112,6 +112,13 @@ export class WebhookDelivery {
   @Prop({ type: Date, default: null })
   leaseUntil!: Date | null;
 
+  @Prop({
+    type: String,
+    default: null,
+    select: false,
+  })
+  leaseToken!: string | null;
+
   createdAt!: Date;
   updatedAt!: Date;
 }
@@ -137,4 +144,9 @@ WebhookDeliverySchema.index({
   workspaceId: 1,
   status: 1,
   createdAt: -1,
+});
+
+WebhookDeliverySchema.index({
+  status: 1,
+  leaseUntil: 1,
 });
