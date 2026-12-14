@@ -28,6 +28,7 @@ async function bootstrap() {
     .setTitle('CallOps API')
     .setDescription('Reliable Call Event Processing Platform')
     .setVersion('1.0')
+    .addBearerAuth()
     .build();
 
   const document = SwaggerModule.createDocument(

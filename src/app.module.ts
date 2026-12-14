@@ -14,6 +14,8 @@ import { WebhooksModule } from './modules/webhooks/webhooks.module.js';
 import { DeliveriesModule } from './modules/deliveries/deliveries.module.js';
 import { OutboxModule } from './modules/outbox/outbox.module.js';
 import { HealthModule } from './modules/health/health.module.js';
+import { UsersModule } from './modules/users/users.module.js';
+import { WorkspaceMembersModule } from './modules/workspace-members/workspace-members.module.js';
 
 @Module({
   imports: [
@@ -55,6 +57,10 @@ import { HealthModule } from './modules/health/health.module.js';
     OutboxModule,
 
     HealthModule,
+
+    UsersModule,
+
+    WorkspaceMembersModule,
   ],
   controllers: [AppController],
   providers: [AppService],
