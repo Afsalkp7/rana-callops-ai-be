@@ -62,6 +62,7 @@ import {
     WorkspaceAccessGuard,
     WorkspaceOwnerGuard,
     MongooseModule,
+    WorkspaceMembersModule,
   ],
 })
 export class WorkspacesModule {}
