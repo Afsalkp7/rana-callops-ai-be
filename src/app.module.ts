@@ -61,6 +61,14 @@ import { WorkspaceMembersModule } from './modules/workspace-members/workspace-me
     UsersModule,
 
     WorkspaceMembersModule,
+
+    CallsModule,
+    
+    UsageModule,
+
+    DeliveriesModule,
+
+    WebhooksModule,
   ],
   controllers: [AppController],
   providers: [AppService],

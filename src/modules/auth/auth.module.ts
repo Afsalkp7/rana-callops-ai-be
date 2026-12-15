@@ -95,6 +95,7 @@ import {
     JwtModule,
     JwtAuthGuard,
     AdminGuard,
+    UsersModule,
   ],
 })
 export class AuthModule {}
